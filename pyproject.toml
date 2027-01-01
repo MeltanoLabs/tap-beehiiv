@@ -34,7 +34,7 @@ license = "Apache-2.0"
 license-files = [ "LICENSE" ]
 requires-python = ">=3.10"
 dependencies = [
-    "singer-sdk~=0.54.9",
+    "singer-sdk>=0.54.9,<0.56.0",
     "requests~=2.34.2",
 ]
 

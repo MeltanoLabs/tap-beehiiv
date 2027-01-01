@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -318,7 +318,7 @@ name = "exceptiongroup"
 version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "typing-extensions", marker = "python_full_version < '3.11'" },
+    { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/50/79/66800aadf48771f6b62f7eb014e352e5d06856655206165d775e675a02c9/exceptiongroup-1.3.1.tar.gz", hash = "sha256:8b412432c6055b0b7d14c310000ae93352ed6754f70fa8f7c34141f91c4e3219", size = 30371, upload-time = "2025-11-21T23:01:54.787Z" }
 wheels = [
@@ -421,7 +421,7 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "zipp", marker = "python_full_version < '3.11'" },
+    { name = "zipp" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/6f/7e/1e7e8dc30634b93ebb3d58a3dea569ad146e656218d3960ab04f62047b29/importlib_metadata-9.0.1.tar.gz", hash = "sha256:ab830580bc0ef3db61ce8fae716389e5462b67e033018bab6d8f80ef17172f99", size = 59124, upload-time = "2026-08-28T15:30:34.646Z" }
 wheels = [
@@ -436,8 +436,8 @@ resolution-markers = [
     "python_full_version >= '3.11' and python_full_version < '3.15'",
 ]
 dependencies = [
-    { name = "lazy-importer", marker = "python_full_version >= '3.11' and python_full_version < '3.15'" },
-    { name = "zipp", marker = "python_full_version >= '3.11' and python_full_version < '3.15'" },
+    { name = "lazy-importer" },
+    { name = "zipp" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/a6/91/0ef39e4ef4407de276289a3759977ac3a8cc546f59c55d725750eae3f41b/importlib_metadata-10.2.0.tar.gz", hash = "sha256:9413a2029fd9ca5669d27f1386071bbfe3c7ebca0545692ec975088241fe1d79", size = 72457, upload-time = "2026-11-09T19:09:10.915Z" }
 wheels = [
@@ -1342,7 +1342,7 @@ wheels = [
 
 [[package]]
 name = "singer-sdk"
-version = "0.54.9"
+version = "0.55.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "backports-datetime-fromisoformat", marker = "python_full_version < '3.11'" },
@@ -1369,9 +1369,9 @@ dependencies = [
     { name = "universal-pathlib" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c1/60/ea8f20e03a6f8c2ff78c5b020ce47a3a3130d5f79603eaa8d22d4095f3bf/singer_sdk-0.54.9.tar.gz", hash = "sha256:09ef3b5974ba012a96f7821bd2ced917a525f0586a39f379a774b48453de9539", size = 1383287, upload-time = "2026-10-19T16:55:43.698Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4c/04/ef541615766833ba5eba4058618f7429e5c8374469a4b10370e8fea03339/singer_sdk-0.55.0.tar.gz", hash = "sha256:519e198bb4f6c2301347bdbacb4c65a7ced11051ccdbb697265555741d123b84", size = 1443009, upload-time = "2026-12-24T12:54:24.379Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/84/28d08253041612525f49bae1bd1dba48535aa457059c1f89360593dbaa5f/singer_sdk-0.54.9-py3-none-any.whl", hash = "sha256:e931af59bcc36e9f1c6c985b1590c72f92e0acfd3226ccdfee6e68cbdb4794be", size = 218385, upload-time = "2026-10-19T16:55:41.793Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/42/afb05e19516cf288853c2acdb5db41bb52772d88576a9a9d47ef3d3aeaff/singer_sdk-0.55.0-py3-none-any.whl", hash = "sha256:6a1c31253bfa08c98742ee3fe73322c97165b62f7767b35a2f130bd784ac148d", size = 240618, upload-time = "2026-12-24T12:54:22.921Z" },
 ]
 
 [package.optional-dependencies]
@@ -1387,8 +1387,8 @@ resolution-markers = [
     "python_full_version < '3.11'",
 ]
 dependencies = [
-    { name = "greenlet", marker = "(python_full_version < '3.11' and platform_machine == 'AMD64') or (python_full_version < '3.11' and platform_machine == 'WIN32') or (python_full_version < '3.11' and platform_machine == 'aarch64') or (python_full_version < '3.11' and platform_machine == 'amd64') or (python_full_version < '3.11' and platform_machine == 'ppc64le') or (python_full_version < '3.11' and platform_machine == 'win32') or (python_full_version < '3.11' and platform_machine == 'x86_64')" },
-    { name = "typing-extensions", marker = "python_full_version < '3.11'" },
+    { name = "greenlet", marker = "platform_machine == 'AMD64' or platform_machine == 'WIN32' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'ppc64le' or platform_machine == 'win32' or platform_machine == 'x86_64'" },
+    { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/19/df/7611a37edc4cfa118c364a7f5dec4889ad0e9f84638a789bbf864c5f7a63/sqlalchemy-2.0.57.tar.gz", hash = "sha256:892e0edd06b8ca2a8a3f9107611047914fd82ccd03735efd706d12aa4da1b773", size = 10018207, upload-time = "2026-11-04T00:58:47.151Z" }
 wheels = [
@@ -1446,7 +1446,7 @@ resolution-markers = [
     "python_full_version >= '3.11' and python_full_version < '3.15'",
 ]
 dependencies = [
-    { name = "typing-extensions", marker = "python_full_version >= '3.11'" },
+    { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/9c/e7/2855174facf54a83b4fa3eddcece3631c6bdae43605dacd69cc3b6794319/sqlalchemy-2.1.8.tar.gz", hash = "sha256:8bc4081dd7c17c073f2384ad0f5ee968e63b43507b2e024a3523c000a06d70da", size = 10627538, upload-time = "2026-11-04T01:18:31.997Z" }
 wheels = [
@@ -1553,7 +1553,7 @@ typing = [
 [package.metadata]
 requires-dist = [
     { name = "requests", specifier = "~=2.34.2" },
-    { name = "singer-sdk", specifier = "~=0.54.9" },
+    { name = "singer-sdk", specifier = ">=0.54.9,<0.56.0" },
 ]
 
 [package.metadata.requires-dev]
